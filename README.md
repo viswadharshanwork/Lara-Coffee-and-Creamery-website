@@ -1,20 +1,35 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Lara Coffee and Creamery
 
-# Run and deploy your AI Studio app
+A website for Lara Coffee and Creamery, a café and creamery in Madurai, Tamil Nadu.
 
-This contains everything you need to run your app locally.
+## Getting started
 
-View your app in AI Studio: https://ai.studio/apps/291bf845-c262-45a1-af5c-b092929917cf
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
+**Requirements:** Node.js 18 or newer.
 
 1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+
+   ```bash
+   npm install
+   ```
+
+2. Start the local development server:
+
+   ```bash
+   npm run dev
+   ```
+
+3. Open the local address printed in the terminal.
+
+## Build
+
+Create a production build with:
+
+```bash
+npm run build
+```
+
+Preview the production build locally with:
+
+```bash
+npm run preview
+```
